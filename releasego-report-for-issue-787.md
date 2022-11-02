@@ -48,6 +48,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 | [2034135](https://dev.azure.com/dnceng/internal/_build/results?buildId=2034135) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2034135&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2022-11-01 17:02 UTC | 2022-11-01 23:02 UTC |
 | [2034497](https://dev.azure.com/dnceng/internal/_build/results?buildId=2034497) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2034497&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2022-11-01 23:15 UTC | 2022-11-02 05:15 UTC |
 | [2034912](https://dev.azure.com/dnceng/internal/_build/results?buildId=2034912) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2034912&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2022-11-02 07:30 UTC | 2022-11-02 13:30 UTC |
+| [2035414](https://dev.azure.com/dnceng/internal/_build/results?buildId=2035414) | 🏃 | 2022-11-02 17:12 UTC | 2022-11-02 17:12 UTC |
 
 ## 1.19.3-1
 
@@ -148,6 +149,15 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Status": "❌",
     "LastUpdate": "2022-11-02T13:30:14.311532495Z",
     "StartTime": "2022-11-02T07:30:00.589340286Z"
+  },
+  {
+    "ID": "2035414",
+    "Version": "1.18.8-1-fips",
+    "Name": "microsoft-go-infra-release-build",
+    "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2035414",
+    "Status": "🏃",
+    "LastUpdate": "2022-11-02T17:12:33.261964591Z",
+    "StartTime": "2022-11-02T17:12:33.261964591Z"
   },
   {
     "ID": "2034200",
