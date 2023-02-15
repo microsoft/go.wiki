@@ -50,7 +50,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 | [2113994](https://dev.azure.com/dnceng/internal/_build/results?buildId=2113994) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2113994&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2023-02-14 23:06 UTC | 2023-02-15 00:27 UTC |
 | [2114180](https://dev.azure.com/dnceng/internal/_build/results?buildId=2114180) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2114180&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2023-02-15 01:25 UTC | 2023-02-15 01:30 UTC |
 | [2114912](https://dev.azure.com/dnceng/internal/_build/results?buildId=2114912) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2114912&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2023-02-15 17:29 UTC | 2023-02-15 17:29 UTC |
-| [2114925](https://dev.azure.com/dnceng/internal/_build/results?buildId=2114925) | 🏃 | 2023-02-15 17:35 UTC | 2023-02-15 17:35 UTC |
+| [2114925](https://dev.azure.com/dnceng/internal/_build/results?buildId=2114925) | ✅ | 2023-02-15 17:35 UTC | 2023-02-15 18:00 UTC |
 
 ⌚ Waiting for first report, 🏃 In progress, ❌ Failed, ✅ Succeeded  
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/microsoft/go/wiki/releasego-report-for-issue-876). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
@@ -160,8 +160,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.20.1-1",
     "Name": "microsoft-go-infra-release-build",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2114925",
-    "Status": "🏃",
-    "LastUpdate": "2023-02-15T17:35:53.431078031Z",
+    "Status": "✅",
+    "LastUpdate": "2023-02-15T18:00:29.383652584Z",
     "StartTime": "2023-02-15T17:35:53.431078031Z"
   }
 ] DATA -->
