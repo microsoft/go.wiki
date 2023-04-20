@@ -30,7 +30,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [2162651](https://dev.azure.com/dnceng/internal/_build/results?buildId=2162651) | 🏃 | 2023-04-19 22:19 UTC | 2023-04-19 22:19 UTC |
+| [2162651](https://dev.azure.com/dnceng/internal/_build/results?buildId=2162651) | ✅ | 2023-04-19 22:19 UTC | 2023-04-20 00:17 UTC |
 
 ⌚ Waiting for first report, 🏃 In progress, ❌ Failed, ✅ Succeeded  
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/microsoft/go/wiki/releasego-report-for-issue-910). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
@@ -68,8 +68,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.20.3-2",
     "Name": "microsoft-go-infra-release-build",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2162651",
-    "Status": "🏃",
-    "LastUpdate": "2023-04-19T22:19:09.940598145Z",
+    "Status": "✅",
+    "LastUpdate": "2023-04-20T00:17:03.68150357Z",
     "StartTime": "2023-04-19T22:19:09.940598145Z"
   }
 ] DATA -->
