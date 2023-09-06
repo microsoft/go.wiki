@@ -24,7 +24,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [2261024](https://dev.azure.com/dnceng/internal/_build/results?buildId=2261024) | ⌚ | 2023-09-06 15:51 UTC | 2023-09-06 15:51 UTC |
+| [2261024](https://dev.azure.com/dnceng/internal/_build/results?buildId=2261024) | 🏃 | 2023-09-06 15:54 UTC | 2023-09-06 15:54 UTC |
 
 ## 1.21.1-1
 
@@ -61,9 +61,9 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.20.8-1",
     "Name": "microsoft-go-infra-release-build",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2261024",
-    "Status": "⌚",
-    "LastUpdate": "2023-09-06T15:51:42.70364977Z",
-    "StartTime": "2023-09-06T15:51:42.70364977Z"
+    "Status": "🏃",
+    "LastUpdate": "2023-09-06T15:54:19.60557043Z",
+    "StartTime": "2023-09-06T15:54:19.60557043Z"
   },
   {
     "ID": "2261023",
