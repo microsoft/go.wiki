@@ -30,7 +30,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [2262958](https://dev.azure.com/dnceng/internal/_build/results?buildId=2262958) | 🏃 | 2023-09-08 16:57 UTC | 2023-09-08 16:57 UTC |
+| [2262958](https://dev.azure.com/dnceng/internal/_build/results?buildId=2262958) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2262958&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2023-09-08 16:57 UTC | 2023-09-08 18:16 UTC |
 
 ⌚ Waiting for first report, 🏃 In progress, ❌ Failed, ✅ Succeeded  
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/microsoft/go/wiki/releasego-report-for-issue-1039). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
@@ -68,8 +68,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.19.13-1",
     "Name": "microsoft-go-infra-release-build",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2262958",
-    "Status": "🏃",
-    "LastUpdate": "2023-09-08T16:57:56.904773925Z",
+    "Status": "❌",
+    "LastUpdate": "2023-09-08T18:16:14.26815318Z",
     "StartTime": "2023-09-08T16:57:56.904773925Z"
   }
 ] DATA -->
