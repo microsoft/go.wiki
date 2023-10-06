@@ -46,7 +46,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 | --- | :---: | --- | --- |
 | [2284514](https://dev.azure.com/dnceng/internal/_build/results?buildId=2284514) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2284514&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2023-10-05 16:52 UTC | 2023-10-05 20:08 UTC |
 | [2284744](https://dev.azure.com/dnceng/internal/_build/results?buildId=2284744) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2284744&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2023-10-05 21:29 UTC | 2023-10-05 22:29 UTC |
-| [2284903](https://dev.azure.com/dnceng/internal/_build/results?buildId=2284903) | 🏃 | 2023-10-06 01:14 UTC | 2023-10-06 01:14 UTC |
+| [2284903](https://dev.azure.com/dnceng/internal/_build/results?buildId=2284903) | ✅ | 2023-10-06 01:14 UTC | 2023-10-06 02:14 UTC |
 
 ⌚ Waiting for first report, 🏃 In progress, ❌ Failed, ✅ Succeeded  
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/microsoft/go/wiki/releasego-report-for-issue-1056). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
@@ -120,8 +120,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.21.2-1",
     "Name": "microsoft-go-infra-release-build",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2284903",
-    "Status": "🏃",
-    "LastUpdate": "2023-10-06T01:14:38.700812389Z",
+    "Status": "✅",
+    "LastUpdate": "2023-10-06T02:14:38.283654672Z",
     "StartTime": "2023-10-06T01:14:38.700812389Z"
   }
 ] DATA -->
