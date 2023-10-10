@@ -16,7 +16,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [2287612](https://dev.azure.com/dnceng/internal/_build/results?buildId=2287612) | 🏃 | 2023-10-10 18:11 UTC | 2023-10-10 18:11 UTC |
+| [2287612](https://dev.azure.com/dnceng/internal/_build/results?buildId=2287612) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2287612&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2023-10-10 18:11 UTC | 2023-10-10 20:25 UTC |
 
 ### microsoft-go-infra-release-start
 
@@ -70,8 +70,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "",
     "Name": "microsoft-go-infra-release-go-images",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2287612",
-    "Status": "🏃",
-    "LastUpdate": "2023-10-10T18:11:04.304533919Z",
+    "Status": "❌",
+    "LastUpdate": "2023-10-10T20:25:22.948954547Z",
     "StartTime": "2023-10-10T18:11:04.304533919Z"
   },
   {
