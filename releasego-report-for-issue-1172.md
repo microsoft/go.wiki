@@ -31,7 +31,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
 | [2411080](https://dev.azure.com/dnceng/internal/_build/results?buildId=2411080) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2411080&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2024-03-21 21:37 UTC | 2024-03-21 21:39 UTC |
-| [2411094](https://dev.azure.com/dnceng/internal/_build/results?buildId=2411094) | 🏃 | 2024-03-21 21:44 UTC | 2024-03-21 21:44 UTC |
+| [2411094](https://dev.azure.com/dnceng/internal/_build/results?buildId=2411094) | ✅ | 2024-03-21 21:44 UTC | 2024-03-21 23:30 UTC |
 
 ### microsoft-go-infra-release-innerloop
 
@@ -117,8 +117,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.21.8-3",
     "Name": "microsoft-go-infra-release-build",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2411094",
-    "Status": "🏃",
-    "LastUpdate": "2024-03-21T21:44:00.403653226Z",
+    "Status": "✅",
+    "LastUpdate": "2024-03-21T23:30:46.050412388Z",
     "StartTime": "2024-03-21T21:44:00.403653226Z"
   },
   {
