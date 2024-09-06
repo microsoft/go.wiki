@@ -24,7 +24,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [2531825](https://dev.azure.com/dnceng/internal/_build/results?buildId=2531825) | ? | 2024-09-05 17:53 UTC | 2024-09-05 17:53 UTC |
+| [2531825](https://dev.azure.com/dnceng/internal/_build/results?buildId=2531825) | ✅ | 2024-09-05 17:53 UTC | 2024-09-06 17:53 UTC |
 
 ### microsoft-go-infra-release-build
 
@@ -103,8 +103,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.22.7-1",
     "Name": "microsoft-go",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2531825",
-    "Status": "?",
-    "LastUpdate": "2024-09-05T17:53:05.200970882Z",
+    "Status": "✅",
+    "LastUpdate": "2024-09-06T17:53:06.125151053Z",
     "StartTime": "2024-09-05T17:53:05.200970882Z"
   },
   {
