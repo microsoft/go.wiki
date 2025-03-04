@@ -57,7 +57,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [2655257](https://dev.azure.com/dnceng/internal/_build/results?buildId=2655257) | 🏃 | 2025-03-04 17:10 UTC | 2025-03-04 17:10 UTC |
+| [2655257](https://dev.azure.com/dnceng/internal/_build/results?buildId=2655257) | ✅ | 2025-03-04 17:10 UTC | 2025-03-04 23:23 UTC |
 
 ### microsoft-go-infra-release-innerloop
 
@@ -152,8 +152,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.24.1-1",
     "Name": "microsoft-go-infra-release-build",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2655257",
-    "Status": "🏃",
-    "LastUpdate": "2025-03-04T17:10:32.924334421Z",
+    "Status": "✅",
+    "LastUpdate": "2025-03-04T23:23:43.093829345Z",
     "StartTime": "2025-03-04T17:10:32.924334421Z"
   },
   {
