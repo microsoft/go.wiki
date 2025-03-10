@@ -10,7 +10,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| 2659718 | 🏃 | 2025-03-10 20:46 UTC | 2025-03-10 20:46 UTC |
+| 2659718 | ❌ | 2025-03-10 20:46 UTC | 2025-03-10 20:51 UTC |
 
 ⌚ Waiting for first report, 🏃 In progress, ❌ Failed, ✅ Succeeded  
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/microsoft/go/wiki/releasego-report-for-issue-1585). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
@@ -21,8 +21,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "",
     "Name": "microsoft-go-infra-release-start",
     "URL": "",
-    "Status": "🏃",
-    "LastUpdate": "2025-03-10T20:46:35.86773Z",
+    "Status": "❌",
+    "LastUpdate": "2025-03-10T20:51:26.392289Z",
     "StartTime": "2025-03-10T20:46:35.86773Z"
   }
 ] DATA -->
