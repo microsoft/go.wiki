@@ -16,7 +16,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [2659930](https://dev.azure.com/dnceng/internal/_build/results?buildId=2659930) | 🏃 | 2025-03-11 00:01 UTC | 2025-03-11 00:01 UTC |
+| [2659930](https://dev.azure.com/dnceng/internal/_build/results?buildId=2659930) | ✅ | 2025-03-11 00:01 UTC | 2025-03-11 00:01 UTC |
 
 ## 1.24.1-5
 
@@ -44,8 +44,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "",
     "Name": "microsoft-go-infra-release-start",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2659930",
-    "Status": "🏃",
-    "LastUpdate": "2025-03-11T00:01:15.721534921Z",
+    "Status": "✅",
+    "LastUpdate": "2025-03-11T00:01:34.551523116Z",
     "StartTime": "2025-03-11T00:01:15.721534921Z"
   },
   {
