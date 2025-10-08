@@ -25,6 +25,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
 | [2810875](https://dev.azure.com/dnceng/internal/_build/results?buildId=2810875) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2810875&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2025-10-08 09:18 UTC | 2025-10-08 09:20 UTC |
+| [2811026](https://dev.azure.com/dnceng/internal/_build/results?buildId=2811026) | 🏃 | 2025-10-08 13:57 UTC | 2025-10-08 13:57 UTC |
 
 ## 1.25.2-1
 
@@ -64,6 +65,15 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Status": "❌",
     "LastUpdate": "2025-10-08T09:20:04.824029226Z",
     "StartTime": "2025-10-08T09:18:05.945355176Z"
+  },
+  {
+    "ID": "2811026",
+    "Version": "1.24.8-1",
+    "Name": "microsoft-go-infra-release-build (official)",
+    "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2811026",
+    "Status": "🏃",
+    "LastUpdate": "2025-10-08T13:57:05.965848114Z",
+    "StartTime": "2025-10-08T13:57:05.965848114Z"
   },
   {
     "ID": "2810876",
