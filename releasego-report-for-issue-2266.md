@@ -40,7 +40,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 | [2969821](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969821) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969821&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2026-05-07 21:41 UTC | 2026-05-07 21:42 UTC |
 | [2969843](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969843) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969843&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2026-05-07 22:11 UTC | 2026-05-07 22:13 UTC |
 | [2969869](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969869) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969869&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2026-05-07 23:06 UTC | 2026-05-07 23:09 UTC |
-| [2969888](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969888) | 🏃 | 2026-05-07 23:34 UTC | 2026-05-07 23:34 UTC |
+| [2969888](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969888) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=2969888&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2026-05-07 23:34 UTC | 2026-05-08 01:04 UTC |
 
 ⌚ Waiting for first report, 🏃 In progress, ❌ Failed, ✅ Succeeded  
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/microsoft/go/wiki/releasego-report-for-issue-2266). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
@@ -150,8 +150,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.26.3-1",
     "Name": "microsoft-go-infra-release-build (official)",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2969888",
-    "Status": "🏃",
-    "LastUpdate": "2026-05-07T23:34:43.107765466Z",
+    "Status": "❌",
+    "LastUpdate": "2026-05-08T01:04:57.466027447Z",
     "StartTime": "2026-05-07T23:34:43.107765466Z"
   }
 ] DATA -->
