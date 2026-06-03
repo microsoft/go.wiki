@@ -10,6 +10,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
+| [2983883](https://dev.azure.com/dnceng/internal/_build/results?buildId=2983883) | ✅ |  | 2026-06-03 21:53 UTC |
 | [2991386](https://dev.azure.com/dnceng/internal/_build/results?buildId=2991386) | ? | 2026-06-03 16:09 UTC | 2026-06-03 16:09 UTC |
 | [2991592](https://dev.azure.com/dnceng/internal/_build/results?buildId=2991592) | ? | 2026-06-03 19:41 UTC | 2026-06-03 19:41 UTC |
 
@@ -99,6 +100,15 @@ For more information about the microsoft/go release process, see [docs/release-p
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/microsoft/go/wiki/releasego-report-for-issue-2339). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
 
 <!-- DATA [
+  {
+    "ID": "2983883",
+    "Version": "",
+    "Name": "microsoft-go-images (official)",
+    "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=2983883",
+    "Status": "✅",
+    "LastUpdate": "2026-06-03T21:53:46.212394182Z",
+    "StartTime": "0001-01-01T00:00:00Z"
+  },
   {
     "ID": "2991386",
     "Version": "",
