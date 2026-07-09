@@ -30,7 +30,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [3018531](https://dev.azure.com/dnceng/internal/_build/results?buildId=3018531) | 🏃 | 2026-07-09 16:50 UTC | 2026-07-09 16:50 UTC |
+| [3018531](https://dev.azure.com/dnceng/internal/_build/results?buildId=3018531) ([Retry](https://dev.azure.com/dnceng/internal/_build/results?buildId=3018531&view=ms.vss-build-web.run-extensions-tab)) | ❌ | 2026-07-09 16:50 UTC | 2026-07-09 20:37 UTC |
 
 ### microsoft-go-infra-release-innerloop (official)
 
@@ -80,8 +80,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.26.5-2",
     "Name": "microsoft-go-infra-release-build (official)",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=3018531",
-    "Status": "🏃",
-    "LastUpdate": "2026-07-09T16:50:07.217263304Z",
+    "Status": "❌",
+    "LastUpdate": "2026-07-09T20:37:39.561728279Z",
     "StartTime": "2026-07-09T16:50:07.217263304Z"
   },
   {
