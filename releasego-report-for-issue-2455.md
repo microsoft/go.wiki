@@ -26,6 +26,12 @@ For more information about the microsoft/go release process, see [docs/release-p
 | --- | :---: | --- | --- |
 | [3052159](https://dev.azure.com/dnceng/internal/_build/results?buildId=3052159) | ✅ | 2026-08-19 20:22 UTC | 2026-08-19 22:28 UTC |
 
+### microsoft-go-canary (unofficial)
+
+| ID | Status | Started | Last Report |
+| --- | :---: | --- | --- |
+| [3052342](https://dev.azure.com/dnceng/internal/_build/results?buildId=3052342) | ? | 2026-08-19 22:28 UTC | 2026-08-19 22:28 UTC |
+
 ### microsoft-go-infra-release-build (official)
 
 | ID | Status | Started | Last Report |
@@ -106,6 +112,15 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Status": "✅",
     "LastUpdate": "2026-08-19T22:28:16.645445542Z",
     "StartTime": "2026-08-19T20:22:49.085520295Z"
+  },
+  {
+    "ID": "3052342",
+    "Version": "1.25.14-1",
+    "Name": "microsoft-go-canary (unofficial)",
+    "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=3052342",
+    "Status": "?",
+    "LastUpdate": "2026-08-19T22:28:21.978307596Z",
+    "StartTime": "2026-08-19T22:28:21.978307596Z"
   },
   {
     "ID": "3051978",
