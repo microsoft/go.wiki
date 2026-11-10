@@ -53,7 +53,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [3132206](https://dev.azure.com/dnceng/internal/_build/results?buildId=3132206) | ? | 2026-11-10 20:46 UTC | 2026-11-10 20:46 UTC |
+| [3132206](https://dev.azure.com/dnceng/internal/_build/results?buildId=3132206) | ✅ | 2026-11-10 20:46 UTC | 2026-11-10 21:42 UTC |
 
 ⌚ Waiting for first report, 🏃 In progress, ❌ Failed, ✅ Succeeded  
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/microsoft/go/wiki/releasego-report-for-issue-2706). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
@@ -145,8 +145,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.27.4-1",
     "Name": "microsoft-go-innerloop (unofficial)",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=3132206",
-    "Status": "?",
-    "LastUpdate": "2026-11-10T20:46:49.765664568Z",
+    "Status": "✅",
+    "LastUpdate": "2026-11-10T21:42:39.954329063Z",
     "StartTime": "2026-11-10T20:46:49.765664568Z"
   }
 ] DATA -->
