@@ -46,7 +46,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | :---: | --- | --- |
-| [3155695](https://dev.azure.com/dnceng/internal/_build/results?buildId=3155695) | ? | 2026-12-09 01:05 UTC | 2026-12-09 01:05 UTC |
+| [3155695](https://dev.azure.com/dnceng/internal/_build/results?buildId=3155695) | ❌ | 2026-12-09 01:05 UTC | 2026-12-09 03:05 UTC |
 
 ## 1.27.5-1
 
@@ -173,8 +173,8 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Version": "1.26.12-1",
     "Name": "microsoft-go-innerloop (unofficial)",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=3155695",
-    "Status": "?",
-    "LastUpdate": "2026-12-09T01:05:26.253538077Z",
+    "Status": "❌",
+    "LastUpdate": "2026-12-09T03:05:39.279090963Z",
     "StartTime": "2026-12-09T01:05:26.253538077Z"
   },
   {
